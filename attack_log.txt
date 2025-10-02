@@ -1,0 +1,11 @@
+=== Ataque de Fuerza Bruta Generativo (Silencioso, Sin Límites) ===
+Objetivo: http://127.0.0.1:8000/login
+Usuario objetivo: str
+Longitud de contraseñas: 2 dígitos numéricos (00... a 99...)
+Total combinaciones posibles: 100
+Se detendrá solo al encontrar o agotar el rango. Modo silencioso activado.
+Inicio: 2025-10-02T12:27:54-05:00
+>>> ¡CONTRASEÑA ENCONTRADA! 12 (intentos=13, tiempo=1s)
+¡Resultado: Login exitoso con contraseña: 12!
+Tiempo total: 2s
+Fin: 2025-10-02T12:27:56-05:00
